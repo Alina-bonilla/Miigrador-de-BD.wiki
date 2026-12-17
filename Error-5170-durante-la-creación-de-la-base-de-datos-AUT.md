@@ -8,7 +8,7 @@ Cannot create file because it already exists.
 Change the file path or the file name, and retry the operation.
 ```
 
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/8b50d7b2-b48f-4014-9e06-d82fa34c9ddd" />
+<img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/8b50d7b2-b48f-4014-9e06-d82fa34c9ddd" />
 
 
 El script `AUT - Modelo.sql` realiza la creación de la base de datos utilizando rutas y nombres predefinidos para sus archivos físicos:
