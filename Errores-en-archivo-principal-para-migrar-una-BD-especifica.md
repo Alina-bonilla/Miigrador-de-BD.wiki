@@ -1,6 +1,12 @@
-# Solución a error de conexiones viejas activas al crear el .ps1 principal para migrar todas las fases de BD especifica que utilizaba paquetes de tipo .dtsx
+Al migrar una BD, se creo un archivo .ps1 principal que ejecuta los archivos .ps1 de las dos fases y la creación de la BD. Este archivo es ejecutado por un archivo de tipo .bat.
+
+<img width="160" height="80" alt="image" src="https://github.com/user-attachments/assets/5bfefc65-95dc-4357-8b48-68d1a6244d6b" />
+
+
+## Solución a error de conexiones viejas activas al crear el .ps1 principal para migrar todas las fases de BD especifica que utilizaba paquetes de tipo .dtsx
 
 Mensaje del error en consola
+
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/6678f84d-e4f4-4ec2-b271-ca955cc34e1b" />
 
 # Cierre de conexiones a bases de datos durante el proceso de migración
